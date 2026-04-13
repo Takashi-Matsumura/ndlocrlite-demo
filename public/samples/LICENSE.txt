@@ -1,0 +1,29 @@
+このディレクトリに含まれる画像ファイルおよびXMLファイルは、
+国立国会図書館 NDLラボ (NDL Lab) が公開する「NDLOCR-Lite」
+リポジトリ (https://github.com/ndl-lab/ndlocr-lite) の
+resource/ 配下からそのまま取得した同梱サンプルです。
+
+著作者: 国立国会図書館
+作品名: NDLOCR-Lite サンプル資料
+ライセンス: Creative Commons Attribution 4.0 International (CC BY 4.0)
+        https://creativecommons.org/licenses/by/4.0/deed.ja
+出典: https://github.com/ndl-lab/ndlocr-lite/tree/master/resource
+関連告知: https://lab.ndl.go.jp/news/2025/2026-02-24/
+
+画像のオリジナル出典:
+- digidepo_2531162_0024.jpg
+  国立国会図書館総務部 編『国立国会図書館スタッフ・マニュアル』E-2,
+  国立国会図書館, 1963.8.
+  https://dl.ndl.go.jp/pid/2531162/1/23
+
+- digidepo_11048278_po_geppo1803_00021.jpg
+  「館内スコープ 次世代室の謎に迫れ!」
+  国立国会図書館月報, 2018, (683), p.20.
+  http://dl.ndl.go.jp/info:ndljp/pid/11048278
+
+- digidepo_3048008_0025.jpg
+  国立国会図書館総務部総務課 編『国立国会図書館年報』昭和27年度,
+  国立国会図書館, 1954.
+  https://dl.ndl.go.jp/pid/3048008/1/25
+
+改変: なし（バイナリそのまま再配布）
